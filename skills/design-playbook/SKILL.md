@@ -18,6 +18,7 @@ description: Personal cross-project UI/UX, motion, and interaction design playbo
 | 主题文件 | 核心内容 | 适用场景 | 关键词 |
 |---|---|---|---|
 | [references/popup-motion-system.md](references/popup-motion-system.md) | 生产级动效参数体系（`PopupMotion`）、六种高级弹窗（毛玻璃、圆环计数、刻度尺原地展开、照片抽屉、原地 3D 翻面、下拉撕口展开）、六种微交互（完成迸发、联动滚翻、叠卡扇开、圆形扩散、吸附画线、惯性滚轮）与克制/合规护栏 | 弹窗重构、弹窗质感升级、按钮完成反馈、主题/入口转场、会员卡/签到/活动弹窗、Flutter/React/移动端交互抛光 | `popup`, `modal`, `sheet`, `motion`, `animation`, `micro-interaction`, `haptics`, `glassmorphism`, `3d-flip`, `circle-reveal`, `弹窗`, `动效`, `微交互` |
+| [references/web-interactions.md](references/web-interactions.md) | 10 个 Web 高级交互（含统一弹性缓动 `cubic-bezier(0.34,1.56,0.64,1)` 与全页单高亮色纪律）：滚动钉住叙事、情境光标、磁吸按钮、图标展开标签、导航悬停指示块、角落扩散悬停、分档拖动条、跟手读数柱状图、悬停跟随预览图、圆形扩散换肤（`View Transitions`），并明确标注 C 端官网与管理后台的适用/禁用边界 | Web 官网/产品展示页交互升级、管理后台悬停/导航/分档滑块/柱状图扫读/换肤抛光 | `web`, `hover`, `scroll`, `sticky`, `cursor`, `magnetic`, `sliding-nav`, `clip-path`, `slider`, `scrubbing-chart`, `view-transitions`, `Web交互`, `悬停`, `滚动叙事`, `跟手读数` |
 
 ---
 
