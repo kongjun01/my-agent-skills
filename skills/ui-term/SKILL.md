@@ -78,6 +78,9 @@ description: Translate vague, plain-language UI, layout, or animation descriptio
 - 「App 首页上面三张主推海报叠在一起往外斜，下面模板列表保持规整平铺，一眼分清主次」→ **层叠与平铺布局形态对比（`Layout Contrast: Fanned Hero vs Flat Grid`）**
 - 「横排卡片别刚好放满，让最后一张卡在屏幕右边露出一小半，不用写箭头就知道能左滑」→ **局部露出（`Partial Card Reveal`）**
 - 「横滑卡片松手后，卡片左边自动吸住对齐上面标题的左边缘，不要停得歪歪扭扭」→ **对齐标题基准线的温和滚动吸附（`Baseline-Aligned Scroll Snap` via `scroll-snap-type: x proximity` + `scroll-padding-left`）**
+- 「叠放卡片轻轻拖一下松手会弹回原位，往左滑过阈值顶卡划走、后面那张自动顶上来、剩余数量跟着减一」→ **阈值滑卡堆与后卡递补（`Swipe Deck Threshold, Spring-Back & Stack Advance`）**
+- 「点列表里的小图直接原地放大展开成详情页大图，文字随后出来；点返回时这张大图顺滑收回列表原位」→ **列表到详情共享容器双向接力（`Bidirectional List-to-Detail Container Transform`）**
+- 「清单还是空的时别留一片空白，给一个醒目按钮直接跳回发现页，跳回去后内容依次浮现出来」→ **空状态直达引导与错峰入场闭环（`Empty-State Action Guide & Staggered Return`）**
 - 「首屏不要塞一堆功能，把主图放大叠在超大背景标题前面，边缘快贴到屏幕边做出张力」→ **单一视觉焦点 + 主体越界压字（`Focal Point & Subject-Over-Type Edge Bleed`）**
 - 「深色背景压暗，中间打一个柔和光圈看得清画面细节，高亮颜色只给斜体重点词和底部右滑按钮」→ **低明度局部光晕（`Atmospheric Spotlight`）+ 按用途分色（`Role-Based Single Accent`）**
 - 「像杂志封面那样暖白纸感底色，照片靠右、左边竖排小字，粗衬线大字轻压图片底边，换照片版式也不变」→ **杂志非对称排版 + 冻结复用版心（`Editorial Asymmetry & Frozen Grid Baseline`）**
