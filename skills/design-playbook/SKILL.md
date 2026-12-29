@@ -25,15 +25,7 @@ description: Personal cross-project UI/UX, motion, and interaction design playbo
 
 > 仅在用户明确要求「保存/沉淀新设计思路」时执行；平时写 UI/做设计只需要按上方索引直接读取同目录下的 `references/*.md` 即可。
 
-当用户说「把这套设计思路保存到 `design-playbook`」「沉淀这个视频的设计思路」或直接发来视频链接/抖音分享口令要求拆解入库时，按以下 4 步执行：
-
-0. **下载视频（如用户提供的是链接或分享口令）**：
-   - 使用同目录下的 [scripts/download_video.sh](scripts/download_video.sh) 下载到本地临时目录（支持抖音/B站/YouTube/X，自动从整段分享口令提取 URL，抖音自动复用本机浏览器 Cookie）：
-     ```bash
-     bash <skill-dir>/scripts/download_video.sh "<链接或分享口令>"
-     ```
-   - 如本机未安装 `yt-dlp`，先运行 `brew install yt-dlp`。
-   - 下载完成后读取返回的 `.mp4` 文件路径进行视频抽帧与设计拆解（临时视频留在 `/tmp/design-playbook-videos`，不要提交进 Git 仓库）。
+当用户说「把这套设计思路保存到 `design-playbook`」「沉淀这个视频的设计思路」或发来本地视频/分析文档要求拆解入库时，按以下 4 步执行：
 
 1. **动态定位 Git 仓库（不写死本机路径）**：
    - 先解析当前 `SKILL.md` 的真实路径（`realpath`）并向上检测是否在 Git 仓库内（`git rev-parse --show-toplevel`）；
