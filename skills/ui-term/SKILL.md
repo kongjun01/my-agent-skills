@@ -48,6 +48,10 @@ description: Translate vague, plain-language UI, layout, or animation descriptio
 - 「悬停卡片时颜色从右上角箭头位置圆圈扩开、文字反色」→ **角落扩散悬停（`Corner Fill Hover` via `clip-path: circle`）**
 - 「不跳页，卡片原地 3D 翻到背面看详情」→ **原地 3D 翻面（`3D Flip to Reveal`）**
 - 「卡片底部有虚线撕口，往下拉过一半展开详情」→ **下拉撕口展开（`Pull Down Reveal`）**
+- 「鼠标经过叠卡只轻轻浮起一点不扰乱页面，点一下这张卡才前抬翻面、其他卡片同步稍稍退后让焦点」→ **两级反馈空间叠卡（`Tiered Spatial Feedback: Subtle Hover Lift vs Focus Flip & Recede`）**
+- 「点资料库里的色板或字体，右侧预览和文件信息同步更新，点复制按钮立刻变完成态停一会儿再恢复」→ **资料库一选多更 + 原位定时复制确认（`Inspector Multi-Slot Sync & Timed Copy Feedback`）**
+- 「切换图片时别硬换，让右侧卡片先快转到 90 度侧面偷偷换上新图和资料，再慢一点转回正面；换色只换色带别糊掉照片」→ **90° 侧面隐身换图（`Asymmetric 90° Edge-Swap Flip`）+ 局部色带换肤（`Band-Only Tint Swap`）**
+- 「一幅画切成五条竖切片错落排着，悬停慢慢回正对齐；切下一幅时五条切片从下往上紧凑接力揭开、不要让人干等」→ **五切片悬停回正 + 紧凑错峰遮罩揭开（`Vertical Sliced Gallery Hover-Align & Compact Stagger Mask Reveal`）**
 
 ### 3. 导航、弹窗与微交互（Nav, Popups & Micro-Interactions）
 - 「顶栏去掉底色和边线，直接融在渐变背景上」→ **透明顶栏（`Transparent Nav`）**
