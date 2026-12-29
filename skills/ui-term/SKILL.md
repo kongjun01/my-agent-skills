@@ -84,8 +84,10 @@ description: Translate vague, plain-language UI, layout, or animation descriptio
 - 「翻引导页别整页硬滑走，让同一张照片从满屏大图缩成微斜相纸，再旋正落进相册格子里，说明字晚一点出来」→ **跨屏共享元素形态转场（`Shared Element Morph Transition`）+ 错峰文案入场（`Staggered Copy`）**
 - 「三屏引导页翻页时，顶部跳过、进度点和底部按钮位置完全不动，只换中间插画和字，最后点完往上收起进首页」→ **多屏动静分离固定框架（`Persistent Chrome & Fixed CTA Anchor`）+ 向上收起入场（`Slide-Up Dismiss to Home`）**
 
-### 6. 苹果式精密控件与多组件联动（Kinetic Controls & Synced Widgets）
-- 「转旋钮靠近 75 这种整档时自动吸住，手指微抖不动，再多拖一点才脱离」→ **带滞回死区的磁性刻度吸附（`Rotary Dial Detent with Hysteresis Deadband`）**
+### 6. 苹果式精密、拟物与暗黑微光控件（Kinetic, Tactile & Dark Controls）
+- 「转旋钮不要绕圈遮住刻度，手指上下滑动就能顺逆时针转，按下不跳数、中间数字保持水平，靠近整档自动吸住、微抖不动」→ **垂直手势映射旋钮 + 滞回磁性吸附（`Vertical-Drag Rotary Dial with Hysteresis Detent`）**
+- 「硬件风格按键不要夸张缩放回弹，点中时键帽微沉、底部阴影变窄、上方小灯亮起，旧按键抬起熄灯，松手保持选中」→ **机械键帽光影下沉 + LED 锁定态（`Tactile Keycap Depression & LED Latching`）**
+- 「多格矩阵里已选中的和当前播放到的位置要分清：已选涂深色，播到已选格整格亮橙色，播到空格只亮橙色边框，播完恢复」→ **填充与描边双独立状态正交矩阵（`Orthogonal Dual-State Matrix: Fill vs Stroke`）**
 - 「切分段标签时，文字不动，后面滑块一边滑一边像橡皮筋拉长，跨的格越多拉得越长，到位收回原宽」→ **距离耦合弹性拉伸标签（`Distance-Coupled Elastic Pill Switcher`）**
 - 「重要操作按钮按下微缩，按住不放外圈进度条和百分比一起涨，提前松手退回归零，按满一圈才变对勾」→ **四态防误触长按确认（`Four-State Hold-to-Confirm Button`）**
 - 「点赞时爱心压扁再弹起变红、数字往上滚加一；取消时变空心、数字往下滚减一」→ **图标微弹 + 语义双向滚动计数（`Squash-Pop Icon & Directional Rolling Counter`）**
@@ -93,3 +95,7 @@ description: Translate vague, plain-language UI, layout, or animation descriptio
 - 「鼠标滑过卡片微微跟着倾斜反高光但不翻面，点一下才绕中轴 3D 翻过去，移开鼠标别自己翻回来」→ **悬停全息微倾与点击翻面解耦（`Decoupled Holographic Hover Tilt & Tap-to-Flip`）**
 - 「点开搜索命令栏列表往下展开，边输边筛、回车执行后收起并在底下闪一下结果，输入框始终固定在原位」→ **原位锚定命令搜索面板（`Anchored Morphing Command Palette`）**
 - 「拖均衡器一根推子曲线跟着动并取消预设高亮，在命令栏输预设名回车和直接点预设按钮的动画轨迹完全一模一样」→ **单数据源多控件同源联动（`Single-Source Multi-Widget Sync`）**
+- 「环形倒计时用同一份毫秒时间同步驱动数字（向上取整）和外圈渐变弧长，暂停同时停住、继续从原位续跑，归零补满环切对勾且可点击重启」→ **单时间源四态环形计时器（`Single-Clock Four-State Focus Timer`）**
+- 「加减调节按钮到上限或下限时自动变暗禁点，不用弹报错提示就能看出调到头了」→ **边界自表达步进器（`Boundary-Aware Dimmed Stepper`）**
+- 「星级评分鼠标划过只预览高亮、移开变回原来的分数，真正点击才提交并短暂显示一下感谢提示」→ **预览与提交分离星级评分（`Preview-Then-Commit Star Rating`）**
+- 「暗黑开关用细渐变描边，关闭时边缘暗下去、打开亮起来，滑块和状态字同步切；搜索框每打一个字下面结果数就实时变小」→ **亮度联动微光开关（`Luminance Glow Switch`）+ 逐字收敛计数搜索（`Live-Count Search`）**
