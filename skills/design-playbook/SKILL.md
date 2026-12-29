@@ -23,17 +23,21 @@ description: Personal cross-project UI/UX, motion, and interaction design playbo
 
 ## 三、新视频设计思路一键入库 SOP
 
+> 仅在用户明确要求「保存/沉淀新设计思路」时执行；平时写 UI/做设计只需要按上方索引直接读取同目录下的 `references/*.md` 即可。
+
 当用户说「把这套设计思路保存到 `design-playbook`」「沉淀这个视频的设计思路」或类似指令时，按以下 4 步执行：
 
-1. **定位仓库**：本 Skill 所在目录的根仓库通常位于 `~/develop/repo/my-agent-skills`（若当前通过软链接读取，请解析真实路径 `realpath` 定位到 Git 仓库根目录）。
+1. **动态定位 Git 仓库（不写死本机路径）**：
+   - 先解析当前 `SKILL.md` 的真实路径（`realpath`）并向上检测是否在 Git 仓库内（`git rev-parse --show-toplevel`）；
+   - 如果当前是 `npx skills` 安装的只读副本（不在 Git 仓库内），则先向用户确认本地是否已有 `my-agent-skills` 克隆目录，或直接临时 `git clone -b master git@github.com:kongjun01/my-agent-skills.git`（若本机配置了独立 SSH Host 别名如 `github-kongjun01` 则优先使用）后在克隆目录中修改。
 2. **脱敏提炼**：
    - 剥离具体项目的品牌名、专属品牌 Hex 色值（改为语义色如「品牌主色」「强调色」「表面色」）、业务专有名词和具体代码文件路径；
    - 保留真正可跨项目复用的：**核心理念、具体数值/曲线/比例参数、交互节奏拆解、适用与禁用场景（克制原则）、工程与无障碍护栏**；
-   - 参考 [references/_template.md](references/_template.md) 写入 `references/<topic-slug>.md`（英文短横线命名，如 `editorial-grid-rhythm.md`）。
+   - 参考同目录下的 [references/_template.md](references/_template.md) 写入 `skills/design-playbook/references/<topic-slug>.md`（英文短横线命名，如 `editorial-grid-rhythm.md`）。
 3. **更新索引**：在上方「二、设计思路索引表」追加一行，填好文件名、核心内容、适用场景与中英文关键词。
 4. **提交并同步**：
-   - 在仓库根目录执行 `git status` 检查变更无误后，提交并推送（如果已配置远端）：
+   - 在 Git 仓库根目录执行：
      ```bash
-     ./scripts/sync.sh push "feat(design-playbook): add <topic-slug>"
+     git add skills/design-playbook/ && git commit -m "feat(design-playbook): add <topic-slug>" && git push
      ```
-   - 提醒用户：在其他电脑上运行 `npx skills update -g`（或 `./scripts/sync.sh pull`）即可同步到全部 Agent。
+   - 提醒用户：在其他电脑（或当前通过 `npx skills` 安装的电脑）运行 `npx skills update -g` 即可同步到全部 Agent。
