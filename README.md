@@ -18,7 +18,8 @@ my-agent-skills/
     │       ├── _template.md                     # 新视频拆解标准模板
     │       ├── popup-motion-system.md           # 六种高级弹窗 + 六种微交互规范
     │       ├── web-interactions.md              # 10 个 Web 高级交互（含 C 端/后台适用边界）
-    │       └── editorial-landing-patterns.md    # 3 套网页美学流派 + 5 种高阶滚动/重组交互
+    │       ├── editorial-landing-patterns.md    # 3 套网页美学流派 + 5 种高阶滚动/重组交互
+    │       └── mobile-app-layout-patterns.md    # 移动端 App 四大排版与横向卡片交互规范（含跨端原语）
     └── admin-design-playbook/                   # 管理后台（Admin / Dashboard）设计总库
         ├── SKILL.md                             # 工作流 + 索引路由 + 跨 Skill 协同 + 入库 SOP
         └── references/

@@ -69,3 +69,10 @@ description: Translate vague, plain-language UI, layout, or animation descriptio
 - 「鼠标在密柱状图上横扫，竖线和数字跟着走，左边柱子亮右边暗」→ **跟手读数柱状图（`Scrubbing Bar Chart`）**
 - 「不用下拉框，改成一格一格拖动吸附的滑条」→ **分档弹性吸附滑块（`Snapping Level Slider`）**
 - 「进页面数字先滚到位，再画曲线，最后填面积和环图」→ **数据与路径错峰入场（`Staggered Metric & SVG Path Reveal`）**
+
+### 5. 移动端 App 排版与横向列表（Mobile App Layout & Carousels）
+- 「封面和文字居中对齐，下面大黑按钮别占满一整行、改小成居中胶囊，别抢主图风头」→ **中轴网格对齐 + 次要按钮降权（`Grid Alignment & CTA De-emphasis`）**
+- 「几张封面像扇子一样错开叠放，最前面那张微微歪一点，中间播放键固定不动别跟着滑走」→ **扇形层叠卡片（`Fanned Card Stack`）+ 外置固定前景控件（`Decoupled Fixed Control`）**
+- 「App 首页上面三张主推海报叠在一起往外斜，下面模板列表保持规整平铺，一眼分清主次」→ **层叠与平铺布局形态对比（`Layout Contrast: Fanned Hero vs Flat Grid`）**
+- 「横排卡片别刚好放满，让最后一张卡在屏幕右边露出一小半，不用写箭头就知道能左滑」→ **局部露出（`Partial Card Reveal`）**
+- 「横滑卡片松手后，卡片左边自动吸住对齐上面标题的左边缘，不要停得歪歪扭扭」→ **对齐标题基准线的温和滚动吸附（`Baseline-Aligned Scroll Snap` via `scroll-snap-type: x proximity` + `scroll-padding-left`）**
