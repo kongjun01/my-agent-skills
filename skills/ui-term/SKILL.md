@@ -83,6 +83,10 @@ description: Translate vague, plain-language UI, layout, or animation descriptio
 - 「像杂志封面那样暖白纸感底色，照片靠右、左边竖排小字，粗衬线大字轻压图片底边，换照片版式也不变」→ **杂志非对称排版 + 冻结复用版心（`Editorial Asymmetry & Frozen Grid Baseline`）**
 - 「翻引导页别整页硬滑走，让同一张照片从满屏大图缩成微斜相纸，再旋正落进相册格子里，说明字晚一点出来」→ **跨屏共享元素形态转场（`Shared Element Morph Transition`）+ 错峰文案入场（`Staggered Copy`）**
 - 「三屏引导页翻页时，顶部跳过、进度点和底部按钮位置完全不动，只换中间插画和字，最后点完往上收起进首页」→ **多屏动静分离固定框架（`Persistent Chrome & Fixed CTA Anchor`）+ 向上收起入场（`Slide-Up Dismiss to Home`）**
+- 「底部悬浮浅色胶囊导航，中间放大一个黑圆加号按钮，点开在底栏上面浮出毛玻璃发布框，发完收起同步刷新页面」→ **悬浮胶囊底栏 + 中央主操作毛玻璃弹层（`Floating Capsule + Center Modal CTA`）**
+- 「底部导航不要五等分，拆成左右两个独立胶囊中间留空，左边放核心页、右边放通知和头像，点头像亮一圈白环且和左边互斥单选」→ **分组式双胶囊底栏 + 共享单选与头像外环（`Split-Group Floating TabBar & Avatar Focus Ring`）**
+- 「浅色悬浮底栏不要厚重选中底色，只在顶部边缘用一根细黑线平滑滑过去，下面图标和字留在原位不动」→ **极简顶部滑动指示线底栏（`Minimal Top-Line Indicator TabBar`）**
+- 「深色半透明悬浮底栏只放 4 个常用纯图标，其余设置和历史收进最右边六点菜单，点开往上滑出工具面板、选完自动收起且不丢当前页」→ **半透明底栏 + 独立状态展开式工具托盘（`Glass Pill + Decoupled Expandable Tool Tray`）**
 
 ### 6. 苹果式精密、拟物与暗黑微光控件（Kinetic, Tactile & Dark Controls）
 - 「转旋钮不要绕圈遮住刻度，手指上下滑动就能顺逆时针转，按下不跳数、中间数字保持水平，靠近整档自动吸住、微抖不动」→ **垂直手势映射旋钮 + 滞回磁性吸附（`Vertical-Drag Rotary Dial with Hysteresis Detent`）**

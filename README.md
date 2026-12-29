@@ -21,6 +21,7 @@ my-agent-skills/
     │       ├── editorial-landing-patterns.md    # 3 套网页美学流派 + 5 种高阶滚动/重组交互
     │       ├── mobile-app-layout-patterns.md    # 移动端 App 四大排版与横向卡片交互规范（含跨端原语）
     │       ├── mobile-onboarding-aesthetics.md  # 移动端 App 引导页五大美学、共享元素转场与多屏规范
+    │       ├── mobile-bottom-nav-patterns.md    # 移动端 App 与小程序五大悬浮底部导航规范（含安全区与三态解耦）
     │       ├── kinetic-controls-interactions.md # 10 个苹果式精密与拟物控件交互规范（含跨控件同源联动）
     │       ├── prismatic-dark-controls.md       # 暗黑微光基础控件与单时间源环形计时器规范（去重精炼）
     │       └── animated-icons.md                # 动态图标选型（Morphicons + Lordicon）与克制规范
