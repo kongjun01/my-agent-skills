@@ -83,3 +83,13 @@ description: Translate vague, plain-language UI, layout, or animation descriptio
 - 「像杂志封面那样暖白纸感底色，照片靠右、左边竖排小字，粗衬线大字轻压图片底边，换照片版式也不变」→ **杂志非对称排版 + 冻结复用版心（`Editorial Asymmetry & Frozen Grid Baseline`）**
 - 「翻引导页别整页硬滑走，让同一张照片从满屏大图缩成微斜相纸，再旋正落进相册格子里，说明字晚一点出来」→ **跨屏共享元素形态转场（`Shared Element Morph Transition`）+ 错峰文案入场（`Staggered Copy`）**
 - 「三屏引导页翻页时，顶部跳过、进度点和底部按钮位置完全不动，只换中间插画和字，最后点完往上收起进首页」→ **多屏动静分离固定框架（`Persistent Chrome & Fixed CTA Anchor`）+ 向上收起入场（`Slide-Up Dismiss to Home`）**
+
+### 6. 苹果式精密控件与多组件联动（Kinetic Controls & Synced Widgets）
+- 「转旋钮靠近 75 这种整档时自动吸住，手指微抖不动，再多拖一点才脱离」→ **带滞回死区的磁性刻度吸附（`Rotary Dial Detent with Hysteresis Deadband`）**
+- 「切分段标签时，文字不动，后面滑块一边滑一边像橡皮筋拉长，跨的格越多拉得越长，到位收回原宽」→ **距离耦合弹性拉伸标签（`Distance-Coupled Elastic Pill Switcher`）**
+- 「重要操作按钮按下微缩，按住不放外圈进度条和百分比一起涨，提前松手退回归零，按满一圈才变对勾」→ **四态防误触长按确认（`Four-State Hold-to-Confirm Button`）**
+- 「点赞时爱心压扁再弹起变红、数字往上滚加一；取消时变空心、数字往下滚减一」→ **图标微弹 + 语义双向滚动计数（`Squash-Pop Icon & Directional Rolling Counter`）**
+- 「翻牌数字从 42 变 43 只翻个位，从 49 变 50 十位和个位一起翻，没变的位别乱动」→ **逐位对比翻页计数（`Per-Digit Diff Split-Flap Counter`）**
+- 「鼠标滑过卡片微微跟着倾斜反高光但不翻面，点一下才绕中轴 3D 翻过去，移开鼠标别自己翻回来」→ **悬停全息微倾与点击翻面解耦（`Decoupled Holographic Hover Tilt & Tap-to-Flip`）**
+- 「点开搜索命令栏列表往下展开，边输边筛、回车执行后收起并在底下闪一下结果，输入框始终固定在原位」→ **原位锚定命令搜索面板（`Anchored Morphing Command Palette`）**
+- 「拖均衡器一根推子曲线跟着动并取消预设高亮，在命令栏输预设名回车和直接点预设按钮的动画轨迹完全一模一样」→ **单数据源多控件同源联动（`Single-Source Multi-Widget Sync`）**
