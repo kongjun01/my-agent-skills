@@ -10,14 +10,17 @@ my-agent-skills/
 ├── scripts/
 │   └── sync.sh                                  # 本地软链与同步兜底脚本
 └── skills/
-    ├── design-playbook/                         # 跨端/Web 弹窗、动效与高级微交互设计库
-    │   ├── SKILL.md                             # 索引路由 + 新视频一键入库 SOP
+    ├── ui-term/                                 # 大白话 → 专业 UI/动效设计术语翻译器（默认只翻译不改代码）
+    │   └── SKILL.md                             # 覆盖滚动/卡片/导航/弹窗/Dashboard 术语字典
+    ├── design-playbook/                         # 跨端/C 端网页与动效设计总库（内置先定义后四步落地工作流）
+    │   ├── SKILL.md                             # 工作流 + 索引路由 + 新思路入库 SOP
     │   └── references/
     │       ├── _template.md                     # 新视频拆解标准模板
     │       ├── popup-motion-system.md           # 六种高级弹窗 + 六种微交互规范
-    │       └── web-interactions.md              # 10 个 Web 高级交互（含 C 端/后台适用边界）
-    └── admin-design-playbook/                   # 管理后台（Admin / Dashboard）设计库
-        ├── SKILL.md                             # 后台设计索引路由 + 后台新思路入库 SOP
+    │       ├── web-interactions.md              # 10 个 Web 高级交互（含 C 端/后台适用边界）
+    │       └── editorial-landing-patterns.md    # 3 套网页美学流派 + 5 种高阶滚动/重组交互
+    └── admin-design-playbook/                   # 管理后台（Admin / Dashboard）设计总库
+        ├── SKILL.md                             # 工作流 + 索引路由 + 跨 Skill 协同 + 入库 SOP
         └── references/
             ├── _template.md                     # 管理后台拆解标准模板
             ├── sidebar-menu-patterns.md         # 6 种高级后台菜单设计模式

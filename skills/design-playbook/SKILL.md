@@ -7,11 +7,13 @@ description: Personal cross-project UI/UX, motion, and interaction design playbo
 
 本 Skill 收录从优质设计分享视频与交互拆解中提炼出的**跨项目、跨技术栈通用设计思路**。所有条目均已去除具体业务色值与项目文件路径，专注于可复用的设计原则、参数基线、反例与克制原则。
 
-## 一、使用方式（按需读取）
+## 一、执行工作流（先定义 → 确认方向 → 四步落地）
 
-1. 先浏览下方**设计思路索引表**，根据当前任务场景选择 1–2 篇最相关的 `references/*.md` 读取；不要一次性把所有参考文档全部加载进上下文。
-2. 落地到具体业务项目时，**项目自身的品牌色、主题 Token 与文件路径以当前项目的 `DESIGN.md` 或主题文件为准**，本库提供交互架构、动效节奏与工程护栏。
-3. 严守每篇文档里的「克制原则」与「工程护栏」（如尊重系统减少动效、无障碍兜底、不给高频路径增加阻尼）。
+新建完整页面或做大幅视觉改版时，**不要一上来直接拼模板代码**，按以下节奏推进：
+1. **先明确页面定义（Brief）**：快速确认 4 件事——目标用户是谁、首屏要传达什么、需要哪些内容区块、每个区块解决什么问题（复杂页面可先落一份 `spec.md`）。
+2. **先做设计判断并确认**：基于页面目标，结合下方索引读取 1–2 篇最相关的 `references/*.md`，先向用户说明「视觉方向 + 首屏布局原则 + 用色纪律 + 核心交互」，确认后再开写；若用户描述较口语化，可先配合 **`ui-term`** Skill 翻译成标准术语。
+3. **四步落地**：按 `01 骨架结构 → 02 视觉/素材位 → 03 排版与数据层级 → 04 样式与动效交互` 完整实现。
+4. **守住边界**：项目自身的品牌色、主题 Token 与文件路径以当前项目的 `DESIGN.md` 或主题文件为准；严守每篇文档里的「克制原则」与无障碍兜底。
 
 ## 二、设计思路索引表
 
@@ -19,6 +21,7 @@ description: Personal cross-project UI/UX, motion, and interaction design playbo
 |---|---|---|---|
 | [references/popup-motion-system.md](references/popup-motion-system.md) | 生产级动效参数体系（`PopupMotion`）、六种高级弹窗（毛玻璃、圆环计数、刻度尺原地展开、照片抽屉、原地 3D 翻面、下拉撕口展开）、六种微交互（完成迸发、联动滚翻、叠卡扇开、圆形扩散、吸附画线、惯性滚轮）与克制/合规护栏 | 弹窗重构、弹窗质感升级、按钮完成反馈、主题/入口转场、会员卡/签到/活动弹窗、Flutter/React/移动端交互抛光 | `popup`, `modal`, `sheet`, `motion`, `animation`, `micro-interaction`, `haptics`, `glassmorphism`, `3d-flip`, `circle-reveal`, `弹窗`, `动效`, `微交互` |
 | [references/web-interactions.md](references/web-interactions.md) | 10 个 Web 高级交互（含统一弹性缓动 `cubic-bezier(0.34,1.56,0.64,1)` 与全页单高亮色纪律）：滚动钉住叙事、情境光标、磁吸按钮、图标展开标签、导航悬停指示块、角落扩散悬停、分档拖动条、跟手读数柱状图、悬停跟随预览图、圆形扩散换肤（`View Transitions`），并明确标注 C 端官网与管理后台的适用/禁用边界 | Web 官网/产品展示页交互升级、管理后台悬停/导航/分档滑块/柱状图扫读/换肤抛光 | `web`, `hover`, `scroll`, `sticky`, `cursor`, `magnetic`, `sliding-nav`, `clip-path`, `slider`, `scrubbing-chart`, `view-transitions`, `Web交互`, `悬停`, `滚动叙事`, `跟手读数` |
+| [references/editorial-landing-patterns.md](references/editorial-landing-patterns.md) | 3 套成体系的 C 端网页美学流派（窄体海报风、素白画廊风、纸感衬线风）+ 5 种高阶滚动/列表重组交互（弧线错峰入场、滚动固定绘线点亮刻度、滚动驱动形态重组、卡片向前翻倒同步换字、筛选平滑重排网格）与四步构建节奏 | 活动落地页、品牌官网首页、创作者/作品集社区首页、产品故事页 | `landing`, `editorial`, `poster`, `gallery`, `serif`, `pinned-section`, `card-flip`, `scroll-morph`, `filter-grid`, `落地页`, `官网`, `海报风`, `画廊风`, `纸感衬线` |
 
 ---
 
