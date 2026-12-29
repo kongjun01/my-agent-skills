@@ -61,6 +61,8 @@ description: Translate vague, plain-language UI, layout, or animation descriptio
 - 「点击深浅色按钮，新主题从按钮位置像圆圈一样铺满全屏」→ **圆形扩散换肤（`Circular Theme Reveal` via `View Transitions` + `clip-path`）**
 - 「鼠标还没碰到按钮，按钮就轻轻被吸过来，离开弹回去」→ **磁吸按钮（`Magnetic Button`）**
 - 「隐藏鼠标箭头，改成一个小圆点，移到大图上变大圆写着查看」→ **情境光标（`Contextual Cursor`）**
+- 「点图标时不要直接换图，让线条旋转重组平滑变成另一个图标（如菜单变叉、播放变暂停、太阳变月亮）」→ **状态变形图标（`State Morph Icon` / `SVG Stroke Morph`）**
+- 「点完发送纸飞机飞出去、或者列表清空后空盒子图标轻轻晃一下给个反馈」→ **一次性操作反馈图标（`Action Motion Feedback Icon` / `Lordicon` / `Lottie`）**
 
 ### 4. 数据看板与控件（Dashboard & Controls）
 - 「左边大卡压住重点，右边小卡错落排开」→ **非对称双列大卡主位（`Asymmetric Bento Grid`）**
@@ -70,9 +72,14 @@ description: Translate vague, plain-language UI, layout, or animation descriptio
 - 「不用下拉框，改成一格一格拖动吸附的滑条」→ **分档弹性吸附滑块（`Snapping Level Slider`）**
 - 「进页面数字先滚到位，再画曲线，最后填面积和环图」→ **数据与路径错峰入场（`Staggered Metric & SVG Path Reveal`）**
 
-### 5. 移动端 App 排版与横向列表（Mobile App Layout & Carousels）
+### 5. 移动端 App 引导页、排版与横向列表（Mobile App Onboarding, Layout & Carousels）
 - 「封面和文字居中对齐，下面大黑按钮别占满一整行、改小成居中胶囊，别抢主图风头」→ **中轴网格对齐 + 次要按钮降权（`Grid Alignment & CTA De-emphasis`）**
 - 「几张封面像扇子一样错开叠放，最前面那张微微歪一点，中间播放键固定不动别跟着滑走」→ **扇形层叠卡片（`Fanned Card Stack`）+ 外置固定前景控件（`Decoupled Fixed Control`）**
 - 「App 首页上面三张主推海报叠在一起往外斜，下面模板列表保持规整平铺，一眼分清主次」→ **层叠与平铺布局形态对比（`Layout Contrast: Fanned Hero vs Flat Grid`）**
 - 「横排卡片别刚好放满，让最后一张卡在屏幕右边露出一小半，不用写箭头就知道能左滑」→ **局部露出（`Partial Card Reveal`）**
 - 「横滑卡片松手后，卡片左边自动吸住对齐上面标题的左边缘，不要停得歪歪扭扭」→ **对齐标题基准线的温和滚动吸附（`Baseline-Aligned Scroll Snap` via `scroll-snap-type: x proximity` + `scroll-padding-left`）**
+- 「首屏不要塞一堆功能，把主图放大叠在超大背景标题前面，边缘快贴到屏幕边做出张力」→ **单一视觉焦点 + 主体越界压字（`Focal Point & Subject-Over-Type Edge Bleed`）**
+- 「深色背景压暗，中间打一个柔和光圈看得清画面细节，高亮颜色只给斜体重点词和底部右滑按钮」→ **低明度局部光晕（`Atmospheric Spotlight`）+ 按用途分色（`Role-Based Single Accent`）**
+- 「像杂志封面那样暖白纸感底色，照片靠右、左边竖排小字，粗衬线大字轻压图片底边，换照片版式也不变」→ **杂志非对称排版 + 冻结复用版心（`Editorial Asymmetry & Frozen Grid Baseline`）**
+- 「翻引导页别整页硬滑走，让同一张照片从满屏大图缩成微斜相纸，再旋正落进相册格子里，说明字晚一点出来」→ **跨屏共享元素形态转场（`Shared Element Morph Transition`）+ 错峰文案入场（`Staggered Copy`）**
+- 「三屏引导页翻页时，顶部跳过、进度点和底部按钮位置完全不动，只换中间插画和字，最后点完往上收起进首页」→ **多屏动静分离固定框架（`Persistent Chrome & Fixed CTA Anchor`）+ 向上收起入场（`Slide-Up Dismiss to Home`）**
