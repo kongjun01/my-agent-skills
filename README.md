@@ -25,11 +25,11 @@ my-agent-skills/
 
 ### 方式 A：使用 `npx skills` CLI（推荐）
 
-先将本仓库推到你的 GitHub 私有仓库（如 `git@github.com:<username>/my-agent-skills.git`），然后在每台电脑执行：
+在任意一台电脑执行：
 
 ```bash
 # 首次安装到全局（自动覆盖 Antigravity / Codex / Claude Code）
-npx skills add git@github.com:<username>/my-agent-skills.git -g -y
+npx skills add git@github.com:kongjun01/my-agent-skills.git -g -y
 
 # 日常在其他电脑拉取最新设计思路
 npx skills update -g
@@ -38,7 +38,7 @@ npx skills update -g
 ### 方式 B：Git Clone + 软链接脚本（改完即时生效，推荐给常写入的主开发机）
 
 ```bash
-git clone git@github.com:<username>/my-agent-skills.git ~/develop/repo/my-agent-skills
+git clone -b master git@github.com:kongjun01/my-agent-skills.git ~/develop/repo/my-agent-skills
 cd ~/develop/repo/my-agent-skills
 
 # 首次挂载软链到 ~/.gemini/config/skills、~/.codex/skills、~/.claude/skills
