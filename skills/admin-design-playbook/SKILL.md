@@ -18,6 +18,7 @@ description: Personal cross-project Admin Dashboard & SaaS console UI/UX design 
 | 主题文件 | 核心内容 | 适用场景 | 关键词 |
 |---|---|---|---|
 | [references/sidebar-menu-patterns.md](references/sidebar-menu-patterns.md) | 6 种高级后台菜单模式：`Transparent Nav`（透明顶栏）、`Expanding Tab`（当前项展开文字）、`Right Rail`（右侧竖轨）、`Icon Rail + Page Title`（图标轨配大标题）、`Icon Rail + Tooltip`（图标轨加悬停提示）、`Quick Actions`（菜单旁快捷操作列），含选型速查表、AI 描述词与前端实现要点 | 新建管理后台、重构导航栏、大屏/看板去冗余侧栏、工具型后台、窄屏多入口后台、高频操作后台 | `admin`, `dashboard`, `sidebar`, `nav`, `menu`, `transparent-nav`, `expanding-tab`, `right-rail`, `icon-rail`, `tooltip`, `quick-actions`, `管理后台`, `后台菜单`, `侧边栏`, `导航` |
+| [references/dashboard-layout-patterns.md](references/dashboard-layout-patterns.md) | 6 种高级 Dashboard 布局与多组件联动规范：多彩错列（`1.42fr:1fr`）、工业分区（`1.02:1:0.72` + 状态筛选/列表/右侧操作联动）、中轴观测（`292/1fr/292` + 时间轴预览）、玻璃点阵（月份带串联指标与趋势）、暖色三栏（`264/1fr/400` + 深浅分区/模式单位同步）、暗色增长（五列 KPI + `1fr/340px` + 四段错峰入场），含网格比例、圆角间距与「不造假联动」克制护栏 | Dashboard 首页设计、数据看板重构、多组件联动交互、KPI 卡片与图表排版、暗色/浅色控制台视觉升级 | `dashboard`, `layout`, `bento`, `grid`, `kpi`, `chart`, `timeline`, `glassmorphism`, `dark-mode`, `stagger`, `linked-state`, `看板`, `仪表盘`, `布局`, `图表交互`, `组件联动` |
 
 ---
 

@@ -19,7 +19,8 @@ my-agent-skills/
         ├── SKILL.md                             # 后台设计索引路由 + 后台新思路入库 SOP
         └── references/
             ├── _template.md                     # 管理后台拆解标准模板
-            └── sidebar-menu-patterns.md         # 6 种高级后台菜单设计模式
+            ├── sidebar-menu-patterns.md         # 6 种高级后台菜单设计模式
+            └── dashboard-layout-patterns.md     # 6 种高级 Dashboard 布局与多组件联动规范
 ```
 
 > **混合组织原则**：
