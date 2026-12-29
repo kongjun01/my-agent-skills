@@ -1,0 +1,11 @@
+sidebar-menu-patterns admin dashboard sidebar nav menu transparent-nav expanding-tab right-rail icon-rail tooltip quick-actions 管理后台 后台菜单 侧边栏 导航
+dashboard-layout-patterns dashboard layout bento grid kpi chart timeline glassmorphism dark-mode stagger linked-state 看板 仪表盘 布局 图表交互 组件联动
+popup-motion-system popup modal sheet motion animation micro-interaction haptics glassmorphism 3d-flip circle-reveal 弹窗 动效 微交互
+web-interactions web hover scroll sticky cursor magnetic sliding-nav clip-path slider scrubbing-chart view-transitions Web交互 悬停 滚动叙事 跟手读数
+editorial-landing-patterns landing editorial poster gallery serif pinned-section card-flip scroll-morph filter-grid arc-deck edge-swap sliced-gallery inspector-sync 落地页 官网 个人主页 资料库 侧面换图 切片展厅
+animated-icons icon morph-icon morphicons lordicon lottie svg-morph empty-state micro-interaction 动态图标 变形图标 图标动效 空状态
+mobile-app-layout-patterns mobile app mini-program grid-alignment fanned-card-stack partial-card-reveal scroll-snap swipe-deck hero-transition container-transform empty-state App设计 移动端排版 扇形层叠 局部露出 滚动吸附 滑卡回弹 图片展开
+mobile-onboarding-aesthetics onboarding focal-point edge-bleed atmosphere spotlight editorial-mobile shared-element hero-transition persistent-chrome 引导页 首屏焦点 光晕层次 杂志排版 共享元素转场 多屏规范
+mobile-bottom-nav-patterns tabbar bottom-nav floating-nav mini-program safe-area split-tabbar tool-tray top-indicator 底部导航 悬浮底栏 小程序底栏 胶囊导航 工具托盘
+kinetic-controls-interactions kinetic skeuomorphic tactile apple-like knob detent keycap led-latching dual-state-matrix elastic-tabs hold-to-confirm split-flap tilt-card command-palette eq-sync 苹果式交互 拟物设计 旋钮吸附 机械按键 状态区分 弹性标签 长按确认 翻页计数
+prismatic-dark-controls dark-mode prismatic glow-border focus-timer countdown single-clock stepper rating upload-progress glow-switch 暗黑微光 渐变描边 环形计时器 步进器 星级评分 进度闭环

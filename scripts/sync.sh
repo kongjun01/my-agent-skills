@@ -39,14 +39,34 @@ case "${1:-link}" in
     link_skills
     ;;
   push)
-    msg="${2:-chore(skills): update design playbook}"
-    git -C "${REPO_DIR}" add -A
-    if git -C "${REPO_DIR}" diff --cached --quiet; then
-      echo "No changes to commit."
-    else
-      git -C "${REPO_DIR}" commit -m "${msg}"
+    if [ "$#" -lt 3 ] || [ -z "$2" ]; then
+      echo 'Use push "message" file... with explicitly authorized paths.' >&2
+      exit 2
     fi
-    git -C "${REPO_DIR}" push
+    msg="$2"
+    shift 2
+    cd "${REPO_DIR}"
+    export GIT_LITERAL_PATHSPECS=1
+    for file in "$@"; do
+      if [ -d "$file" ] || { [ ! -f "$file" ] && ! git ls-files --error-unmatch -- "$file" >/dev/null 2>&1; }; then
+        echo "Expected an individual repository file: $file" >&2
+        exit 2
+      fi
+    done
+    upstream="$(git rev-parse --abbrev-ref --symbolic-full-name '@{upstream}')"
+    if [ "$(git rev-list --count "${upstream}..HEAD")" != 0 ]; then
+      echo "Review existing outgoing commits before pushing." >&2
+      exit 1
+    fi
+    if ! git diff --cached --quiet -- "$@"; then
+      echo "Selected files have staged edits. Review them before committing." >&2
+      exit 1
+    fi
+    python3 scripts/library.py check
+    git add -- "$@"
+    git diff --cached --check -- "$@"
+    git commit --only -m "${msg}" -- "$@"
+    git push
     ;;
   status)
     git -C "${REPO_DIR}" status -sb
@@ -65,7 +85,7 @@ case "${1:-link}" in
     done
     ;;
   *)
-    echo "Usage: $0 {link|pull|push [commit-msg]|status}"
+    echo "Usage: $0 {link|pull|push <commit-msg> <file>...|status}"
     exit 1
     ;;
 esac
