@@ -10,11 +10,16 @@ my-agent-skills/
 ├── scripts/
 │   └── sync.sh                                  # 本地软链与同步兜底脚本
 └── skills/
-    └── design-playbook/                         # 总控设计思路库（只占 1 个 Skill 槽位）
-        ├── SKILL.md                             # 索引路由 + 新视频一键入库 SOP
+    ├── design-playbook/                         # 移动端/通用弹窗与微交互设计库
+    │   ├── SKILL.md                             # 索引路由 + 新视频一键入库 SOP
+    │   └── references/
+    │       ├── _template.md                     # 新视频拆解标准模板
+    │       └── popup-motion-system.md           # 六种高级弹窗 + 六种微交互规范
+    └── admin-design-playbook/                   # 管理后台（Admin / Dashboard）设计库
+        ├── SKILL.md                             # 后台设计索引路由 + 后台新思路入库 SOP
         └── references/
-            ├── _template.md                     # 新视频拆解标准模板
-            └── popup-motion-system.md           # 六种高级弹窗 + 六种微交互规范
+            ├── _template.md                     # 管理后台拆解标准模板
+            └── sidebar-menu-patterns.md         # 6 种高级后台菜单设计模式
 ```
 
 > **混合组织原则**：
